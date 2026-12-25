@@ -6,7 +6,7 @@ the old-school community chat experience, running on your own server.
 
 ---
 
-## CONTENTS
+## CONTENTST
 
 1. Overview
 2. MSN Chat IRCx Server
@@ -170,7 +170,7 @@ matching the desktop client experience.
 
 Embed it in a website page with:
 
-    <iframe src="https://chat.newagepimping.com"
+    <iframe src="https://chat.yoursite.com"
             width="100%" height="700"></iframe>
 
 Or link straight to the web chat address.
@@ -242,7 +242,7 @@ point the client at any server, then restart the client.
     }
 
 Public server example:
-- server_ip: chat.newagepimping.com
+- server_ip: chat.yoursite.com
 - server_port: 6697
 - use_tls: true
 
@@ -266,7 +266,7 @@ Notes:
 
 1. Run the server somewhere public, online 24/7:
    a small VPS, or your PC left on with port forwarding.
-2. Point a domain at it, e.g. chat.newagepimping.com.
+2. Point a domain at it, e.g. chat.yoursite.com.
 3. Open ports:
    - 6667 for chat clients
    - 8080 for web chat
